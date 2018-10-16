@@ -2,9 +2,9 @@
 
 Norman
 ---
-___Starter class ->__ Loads all S3 objects, queries player for which object to use and calls Loader methods to get actual game data. With the actual game data, _Starter calls GameManager methods to initialize the game.
+___Starter class ->__ Queries player for which object to use and passes them to Loader to download that object and calls JSON Handler methods to return with the actual game data, _Starter calls GameManager methods to initialize the game after.
 
-__Loader class ->__ gets S3 objects and uses JSONHandler to get actual game data and returns them to _Starter class
+__Loader class ->__ gets S3 object-name, downloads Object and uses JSONHandler to get actual game data from JSON and returns them to _Starter class for initialization of game.
 
 __GameManager class ->__ gets data, and initializes the right game variables. GameManager also initializes TurnManager to contain all turns (if new_game, is empty. if load_game, previous turns of that game)
 
