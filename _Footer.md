@@ -1,3 +1,3 @@
-https://aws.amazon.com/blogs/developer/devops-meets-security-security-testing-your-aws-application-part-ii-integration-testing/
+I'll place my design for and thoughts on the rest of the project requirements.
 
-Test AWS-part
+-Norman
