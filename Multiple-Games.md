@@ -21,11 +21,11 @@ __Game Session Requirements__
 
 2. Change gameID validator (queryGame in _Starter) to check if there's enough of the same characters in GameList produced by ArrayList games (an argument to a function somewhere)
 
-__WHAT IS THIS?__
+__What is this?__
 The function MUST take in an input from user for which game to load. The input must see if there's enough characters in the input to match a unique gameID.
 
 __Test Cases__
-List:
+Game List:
 apple-12
 apple-223
 banana-3
@@ -41,6 +41,3 @@ Output: apple-12
 
 Input: ba
 Output: banana-3
-
-# The Chatbot
-The chatbot should takecare of keeping track of which userID belongs to which player, to give the current game status to
