@@ -1,14 +1,8 @@
-# NEED TO DO
-
-* Input redirection calling Telegram functions to ask players for input
-* SessionID -- object in Bucket should have a counter for players
-* SessionID -- observer for object player count, if 3, start game, otherwise keep waiting
-
-# Chatbot v5
-* Telegram API for console - bot interaction
-* commands list
-* Timeout
-
-
 # DESIGN
---
+The Chatbot will be acting as a proxy for the Telegram users to play the game. What this does is passing telegram inputs and returning the java-program's outputs.
+
+```
+Limitations. Only 1 instance can be created.
+```
+
+# Chatbot commands
